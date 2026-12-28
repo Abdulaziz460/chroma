@@ -1,3 +1,4 @@
 packages:
   - 'packages/*'
   - 'packages/ai-embeddings/*'
+trustLockfile: true

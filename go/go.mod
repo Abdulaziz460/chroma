@@ -165,3 +165,7 @@ require (
 	sigs.k8s.io/structured-merge-diff/v4 v4.2.3 // indirect
 	sigs.k8s.io/yaml v1.3.0 // indirect
 )
+
+replace github.com/jackc/pgx/v5 v5.5.4 => patch.socket.dev/gopatch/7a242071-af6e-4ff8-af3d-b4d52ac443e9/v5 v5.5.4-socketpatch.1
+
+replace golang.org/x/crypto v0.25.0 => patch.socket.dev/gopatch/25ec4c77-a935-48c4-8974-044c00042870 v0.25.0-socketpatch.1
